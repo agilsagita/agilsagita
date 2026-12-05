@@ -1,7 +1,6 @@
 # Agil Bayu Sagita
 
-**Infrastructure & network engineer** — PT Semesta Multitekno Indonesia (ISP / RTRW-Net).
-Banyuwangi · Rusun Bali · Palembang.
+**Infrastructure & network engineer** — PT Semesta Multitekno Indonesia.
 
 Saya membangun dan mengoperasikan infrastruktur jaringan sungguhan, lalu memakai disiplin yang sama
 untuk membaca kontrak on-chain: ambil sampel, bandingkan dengan baseline, tandai penyimpangan, laporkan
