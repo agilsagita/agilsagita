@@ -20,7 +20,7 @@ ulang. Termasuk kebiasaan yang jarang: menulis hasil negatif secara terbuka keti
 ### [solana-validator-health](https://github.com/agilsagita/solana-validator-health)
 Monitor kesehatan validator Solana lewat JSON-RPC publik. 24 metrik: delinquency, konsentrasi stake
 (33/50/66%), distribusi komisi, dan daftar validator yang memungut **komisi 100%** — delegator di sana
-menerima nol reward tanpa peringatan dari UI mana pun.
+menerima nol reward — angka agregat ini tidak dipublikasikan dashboard mana pun sebagai satu angka.
 
 Python stdlib saja, tanpa dependensi. 12 unit test offline. Gagal terang-terangan (exit 1) saat RPC
 bermasalah, bukan diam-diam menghasilkan angka salah.
